@@ -1,3 +1,4 @@
+This page covers some example uses of this library's components.
 # Linear Algebra
 Import the component:
 ```c++
