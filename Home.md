@@ -1,3 +1,3 @@
 # Welcome to Eulerus!
 
-This wiki will explain a bit about how Eulerus works.
+This wiki explains a bit about how to use Eulerus, as well as some of the mathematics behind its implementation.
