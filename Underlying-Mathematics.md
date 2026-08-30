@@ -1,0 +1,1 @@
+This page covers some of the mathematics behind a few of the implementations in this library.
