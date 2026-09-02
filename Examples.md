@@ -8,9 +8,10 @@ using namespace eulerus::linear_algebra;
 ## Vectors
 ### Creating Vectors
 ```c++
-Vector<2, double> vector_a{1.0, 2.0}; // 2D vector of doubles
-Vector<3, float> vector_b{1.0f, 2.0f, 3.0f}; // 3D vector of floats
-Vector<2> vector_c; // Defaults to a vector of doubles initialized to 0: [0.0, 0.0]
+Vector<2, double> vector_a{1.0, 2.0}; // 2D double vector
+Vector<3, float> vector_b{1.0f, 2.0f, 3.0f}; // 3D float vector
+Vector<4> vector_c; // Defaults to a double vector initialized to 0: [0.0, 0.0, 0.0, 0.0]
+Vector vector_d{1, 2, 3}; // Automatically deduces the size and type as a 3D int vector
 ```
 ### Vector Operations
 ```c++
